@@ -3,7 +3,7 @@
 # ------------------------------
 
 pkgname=fcitx5-ngosen
-version=1.14.7
+version=1.14.8
 revision=1
 short_desc="Ngó Sen, a Vietnamese input method for fcitx5"
 maintainer="Kaiwne <kaiwne@proton.me>"
@@ -22,7 +22,7 @@ depends="python3-QtPy python3-pyqt6-widgets python3-pyqt6-gui python3-pyqt6-dbus
 # ------------------------------
 
 distfiles="https://github.com/ngosen/ngosen/archive/refs/tags/ngosen-${version}-${revision}.tar.gz"
-checksum="a86d92b3d8d91d3d42967265bb9c24f2735e697357e8cd48e190277dd69de91d"
+checksum="d4a28e4ea9758a84e5c8bd7ec32eb36cf139bf296941e873887551c5fa069ac6"
 
 # ------------------------------
 
