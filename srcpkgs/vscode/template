@@ -3,7 +3,7 @@
 # ------------------------------
 
 pkgname=vscode
-version=1.149.0
+version=1.150.0
 revision=1
 archs="x86_64"
 create_wrksrc=yes
@@ -23,7 +23,7 @@ noshlibprovides=yes
 # ------------------------------
 
 distfiles="https://update.code.visualstudio.com/${version}/linux-deb-x64/stable>code_${version}_amd64.deb"
-checksum="8a0c1d93050d34d35efee5814ac69b55f14ff175f5f05ebfde448850b0f3ad72"
+checksum="62f0f3444fd6da00b5cbb5112e35c32d974913be7d19aa9c3b42eafc20dd706e"
 
 # ------------------------------
 
