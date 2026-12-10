@@ -3,7 +3,7 @@
 # ------------------------------
 
 pkgname=mangowc
-version=0.19.13
+version=0.19.14
 revision=1
 conf_files="/etc/mango/config.conf"
 short_desc="Dwl-based wayland compositor using scenefx"
@@ -25,4 +25,4 @@ desc_option_xwayland="Enable Xwayland support"
 # ------------------------------
 
 distfiles="https://github.com/mangowm/mango/archive/refs/tags/${version}.tar.gz"
-checksum="b6c9fc5a187a7cf25a849c8e8bf18f67546045eab7714ed63ab597bbc8daf29c"
+checksum="8d6a2ee81c98c7a1db01d9ab13dd972970274d1e4c6f4435377efd60169bc764"
