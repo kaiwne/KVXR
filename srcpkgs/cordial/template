@@ -4,14 +4,14 @@
 
 _dynarmic_version=a46601580d5512d324104f985b5f0209dc980ddc
 _dynarmic_biscuit_version=2581d93ecf4fc9d554efa3438c776267352659de
-_dynarmic_catch2_version=35d98071b9871d8be82c136e7e4f223be5261ffc
-_dynarmic_fmt_version=0da31ba0160b5fc08a0bccb850a33e2542f4b46e
+_dynarmic_catch2_version=d516f21139b479f28b4feb20829e8bb77c602bda
+_dynarmic_fmt_version=3e13da762f75269320e5b424c75d1e4744d2ea9f
 _dynarmic_mcl_version=5fc4beaf331037649b10625736b41365defb4f50
 _dynarmic_oaknut_version=94c726ce0338b054eb8cb5ea91de8fe6c19f4392
 _dynarmic_robin_map_version=91362aab8f2c63ef90bf7c21fb2c3283ded5ae48
 _dynarmic_xbyak_version=bfb01d1187b8d721fa32e9617f04f8b40dcc2ed3
 _dynarmic_zycore_c_version=958804c4e26e72d40ac328f8a11fe3dd043fb74f
-_dynarmic_zydis_version=19c8a38195bb2b3330816b29bc2c7ac6a8c6b1af
+_dynarmic_zydis_version=4dccded0896c210b605fad30e14548870aa27ff3
 
 _libjnivm_version=f24b98c198fcc5c59a68d1efadd3f5791eb01c2e
 
@@ -23,7 +23,7 @@ _mcpell_core_version=0235714fbf5593df145e8f991f82c5926c2df2df
 
 pkgname=cordial
 version=0.34.2
-revision=16
+revision=17
 short_desc="Runs Roblox's official Android build, run natively on Linux"
 maintainer="Kaiwne <kaiwne@proton.me>"
 license="GPL-3.0-or-later"
@@ -57,14 +57,14 @@ distfiles="https://github.com/luohoa97/cordial/archive/refs/tags/v${version}.tar
 checksum="8a59cbd4211bcb6207a8bff0d8ab9dbb5b69d1d41265c9d19e9010cd71327357
           73c7f7fbf573c542767a4146297e4954369485077ae3880395445af787de0915
           a2e32ef7068c1f7fa1127b418449453addd609048d67522116f8618102db0ab5
-          b548b3adc4d6ab2c4c15854770b09d3b469f16b417814f874dfbcefc39ceac5a
-          d809ed556a13765292a81600faec4c6bffb0570fb69b8764bf332045a5b02d0b
+          6907778de7cf2e8a063d7c3c7df0e857b0b905ea96c0c400c70860bcc4da2fcc
+          20081a8b5e051f39e8f584bb92eb3b33db0e3e9ce3585afa9ceb95291edd8373
           36a2200e7940838112c9967388685a5178c2e9a110233193b914f54b2e2f51fd
           c404db82002f9a851a412b3d55ac9be8a42a2e319fd2fc8a73e63e6ef5d4f97b
           c313acf3eb2d45984f33a5230e6280e7a67114944317d46260baa428dbc5f810
           ef2b731c8a9d297f1abdccf13913b6c11bf6ae6136ed25330e45ffe113a87810
           1063fcedad365de030110f137e910728c20a9c2f74f0288c037d6098474eccc9
-          8d64e4ae92b76d5019cbf4cf57137687903adcc6093108dc46a96ac78bc8c367
+          577ca39a22913dfe474782e53830e55c8a1773ff894caba18f6df54785379057
           9998e7c7261bc78c4da33951bec283125a2d2c524975e0a56adf288ef675f95a
           b793d36926a28f925af15fef1e8ea19bb02619080f0e9e9d0cd4acc8128bff62
           5d041cc651457ed5b781194c0a84fc9120d33500e6d29725b2e2701b2f5e6782
