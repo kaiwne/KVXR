@@ -3,7 +3,7 @@
 # ------------------------------
 
 _dynarmic_version=a46601580d5512d324104f985b5f0209dc980ddc
-_dynarmic_biscuit_version=2581d93ecf4fc9d554efa3438c776267352659de
+_dynarmic_biscuit_version=b4bb89a324f7d642ec3269776866ca907389e7cb
 _dynarmic_catch2_version=d516f21139b479f28b4feb20829e8bb77c602bda
 _dynarmic_fmt_version=2fc1b791713ef2f933afae35870577581f3e008d
 _dynarmic_mcl_version=5fc4beaf331037649b10625736b41365defb4f50
@@ -22,8 +22,8 @@ _mcpell_core_version=0235714fbf5593df145e8f991f82c5926c2df2df
 # ------------------------------
 
 pkgname=cordial
-version=0.34.2
-revision=18
+version=0.35.1
+revision=1
 short_desc="Runs Roblox's official Android build, run natively on Linux"
 maintainer="Kaiwne <kaiwne@proton.me>"
 license="GPL-3.0-or-later"
@@ -54,9 +54,9 @@ distfiles="https://github.com/luohoa97/cordial/archive/refs/tags/v${version}.tar
            https://github.com/minecraft-linux/android_bionic/archive/${_mcpell_bionic_version}.tar.gz
            https://github.com/minecraft-linux/android_core/archive/${_mcpell_core_version}.tar.gz"
 
-checksum="8a59cbd4211bcb6207a8bff0d8ab9dbb5b69d1d41265c9d19e9010cd71327357
+checksum="b561be9e5a7cde0b02b466a1c7fdacb4d345131af268c36d049d0746eae03ada
           73c7f7fbf573c542767a4146297e4954369485077ae3880395445af787de0915
-          a2e32ef7068c1f7fa1127b418449453addd609048d67522116f8618102db0ab5
+          1751b45dcc33726a9d227e1fcb17b245f7e4ddca890c5527755aeaf65c5aec30
           6907778de7cf2e8a063d7c3c7df0e857b0b905ea96c0c400c70860bcc4da2fcc
           b73395974f91a643e5fe5c7714e8b2d5fa591c123878ed90fad5dab594561eca
           36a2200e7940838112c9967388685a5178c2e9a110233193b914f54b2e2f51fd
