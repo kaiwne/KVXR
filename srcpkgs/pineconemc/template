@@ -3,7 +3,7 @@
 # ------------------------------
 
 pkgname=pineconemc
-version=11.1.2
+version=12.0.0
 revision=1
 short_desc="Prism Launcher fork with integrated support for Ely.by accounts"
 maintainer="Kaiwne <kaiwne@proton.me>"
@@ -22,7 +22,7 @@ depends="virtual?java-runtime qt6-svg qt6-imageformats qt6-plugin-tls-openssl"
 # ------------------------------
 
 distfiles="https://github.com/ElyPrismLauncher/Launcher/releases/download/${version}/PineconeMC-${version}.tar.gz"
-checksum="37fc004c93656e89bc8df93fe6d49f1cf90f2b6ebbbae1ffabeb92c970aa7a56"
+checksum="736ffa31fe8c5e4f5c2ee8fd9130fa20d7dc02f828593b0c5f449f41d9d8f4c1"
 
 # ------------------------------
 
