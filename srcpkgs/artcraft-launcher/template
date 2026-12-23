@@ -3,7 +3,7 @@
 # ------------------------------
 
 pkgname=artcraft-launcher
-version=0.21.0
+version=0.21.1
 revision=1
 archs="x86_64"
 short_desc="Unified launcher to install, update, and open Craft App Suite apps"
@@ -21,7 +21,7 @@ nopie=yes
 # ------------------------------
 
 distfiles="https://github.com/storytold/craft-launcher/releases/download/v${version}/artcraft-launcher-${version}-linux-x86_64.tar.gz"
-checksum="d9cef6c93b77bafb02ff326ab22d25fb515bf308983ebf2bb3b3c03a4189e774"
+checksum="a813c5a6c52d633e453827fe396e78d1185bc70613450de47761988cc836b527"
 
 # ------------------------------
 
