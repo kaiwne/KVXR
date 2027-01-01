@@ -5,7 +5,7 @@
 _dynarmic_version=a46601580d5512d324104f985b5f0209dc980ddc
 _dynarmic_biscuit_version=b4bb89a324f7d642ec3269776866ca907389e7cb
 _dynarmic_catch2_version=12dc2822284d23dae8cada9783a5aada50ceb1b8
-_dynarmic_fmt_version=a2d597b3260d4073e9714aca7bc02bedce138701
+_dynarmic_fmt_version=d7148382a8d8d2407a1a11e5cb05980b06999232
 _dynarmic_mcl_version=5fc4beaf331037649b10625736b41365defb4f50
 _dynarmic_oaknut_version=94c726ce0338b054eb8cb5ea91de8fe6c19f4392
 _dynarmic_robin_map_version=91362aab8f2c63ef90bf7c21fb2c3283ded5ae48
@@ -23,7 +23,7 @@ _mcpell_core_version=0235714fbf5593df145e8f991f82c5926c2df2df
 
 pkgname=cordial
 version=0.37.8
-revision=1
+revision=2
 short_desc="Runs Roblox's official Android build, run natively on Linux"
 maintainer="Kaiwne <kaiwne@proton.me>"
 license="GPL-3.0-or-later"
@@ -58,7 +58,7 @@ checksum="d2cb07c7dba15576e4e54cc853fdc040b28df4339717b81272b9959a52bd8fa5
           73c7f7fbf573c542767a4146297e4954369485077ae3880395445af787de0915
           1751b45dcc33726a9d227e1fcb17b245f7e4ddca890c5527755aeaf65c5aec30
           20ea0d60037734a6f3f1b884362d9e5277e87188ca86b1ad37858a5c65634b99
-          8c66f0052f35055ff2ac8fc7d9b23b480d39d2bdafe07849cf45cb1a1a55a5b1
+          fdf7685b1d9a10954a06239c8d1ffa46b96d762bbb9065c0e1cf0684cc8910f6
           36a2200e7940838112c9967388685a5178c2e9a110233193b914f54b2e2f51fd
           c404db82002f9a851a412b3d55ac9be8a42a2e319fd2fc8a73e63e6ef5d4f97b
           c313acf3eb2d45984f33a5230e6280e7a67114944317d46260baa428dbc5f810
